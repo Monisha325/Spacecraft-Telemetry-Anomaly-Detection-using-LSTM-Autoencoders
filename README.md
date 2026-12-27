@@ -1,5 +1,5 @@
 # 🚀 Spacecraft Telemetry Anomaly Detection
-**ISRO Vikram Sarabhai Space Centre (VSSC) — Internship Project**
+
 
 > An end-to-end deep learning pipeline for **unsupervised anomaly detection** in spacecraft telemetry using LSTM Autoencoders, validated on NASA's SMAP & MSL benchmark dataset.
 
